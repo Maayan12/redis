@@ -1365,6 +1365,7 @@ void delGenericCommand(client *c, int lazy) {
 }
 
 void delCommand(client *c) {
+    usleep(500000); /* 0.5 second delay */
     delGenericCommand(c,server.lazyfree_lazy_user_del);
 }
 
