@@ -5851,6 +5851,10 @@ void commandDocsCommand(client *c) {
     }
 }
 
+void pastenCommand(client *c) {
+    addReplyStatus(c,"67");
+}
+
 /* COMMAND GETKEYS arg0 arg1 arg2 ... */
 void commandGetKeysCommand(client *c) {
     getKeysSubcommand(c);
