@@ -1,0 +1,19 @@
+{
+    "PASTEN": {
+        "summary": "Returns the best number!",
+        "complexity": "O(1)",
+        "group": "generic",
+        "since": "8.6.1",
+        "arity": -1,
+        "function": "pastenCommand",
+        "command_flags": [
+            "LOADING",
+            "STALE",
+            "SENTINEL"
+        ],
+        "reply_schema": {
+            "description": "the best number!",
+            "type": "string"
+        }
+    }
+}
